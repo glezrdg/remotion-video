@@ -1,0 +1,17 @@
+// Segment durations in seconds
+export const COLD_OPEN_DURATION = 4;
+export const TITLE_DURATION = 4;
+export const PROBLEM_DURATION = 6;
+export const SOLUTION_DIAGRAM_DURATION = 7;
+export const CODE_REVEAL_DURATION = 8;
+export const BROLL_DURATION = 5;
+export const FINALE_DURATION = 4;
+
+export const TOTAL_DURATION =
+  COLD_OPEN_DURATION +
+  TITLE_DURATION +
+  PROBLEM_DURATION +
+  SOLUTION_DIAGRAM_DURATION +
+  CODE_REVEAL_DURATION +
+  BROLL_DURATION +
+  FINALE_DURATION;

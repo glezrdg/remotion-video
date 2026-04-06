@@ -16,6 +16,8 @@ import {
 } from "./compositions/example1/Composition";
 import { Example2Square } from "./compositions/example2/Composition";
 import { MyVideo } from "./compositions/my-video/Composition";
+import { CinematicDemo } from "./compositions/cinematic-demo/Composition";
+import { NeomacCosmos } from "./compositions/neomac-cosmos/Composition";
 import { VIDEO_CONFIG, getDurationInFrames } from "./config";
 import {
   sampleTypeScript,
@@ -28,6 +30,14 @@ export const RemotionRoot: React.FC = () => {
     <>
       {/* Compositions - use /new-composition to create your own */}
       <Folder name="Compositions">
+        <Folder name="NeomacCosmos">
+          <NeomacCosmos />
+        </Folder>
+
+        <Folder name="CinematicDemo">
+          <CinematicDemo />
+        </Folder>
+
         <Folder name="MyVideo">
           <MyVideo />
         </Folder>
